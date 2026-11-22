@@ -1,7 +1,7 @@
 <p align="center">
   <img src="logo.png" alt="Hackthon-X Red Team Hacker Banner" width="100%">
 </p>
-# 👾 hacktho-x | Red Team Operator
+
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Red+Team+Operator;Offensive+Security+Enthusiast;Ethical+Hacker;Breaking+Systems+to+Build+Better+Defenses" />
