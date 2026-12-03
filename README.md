@@ -111,13 +111,14 @@ I believe cybersecurity is not just about finding vulnerabilities. It's about un
 \</p>
 
 ---
+## 🟣 My Motto
 
-\<p align="center">
-&#x20; \<b>🟣 HACK • TEST • DEFEND • IMPROVE 🟣\</b>
-&#x20; \<br>
-&#x20; \<i>Building a more secure tomorrow.\</i>
-\</p>
+<p align="center">
+  <b>🟣 HACK • TEST • DEFEND • IMPROVE 🟣</b>
+  <br>
+  <i>Building a more secure tomorrow.</i>
+</p>
 
-\<p align="center">
-&#x20; \<sub>All security testing should be conducted only on systems you own or have explicit authorization to assess.\</sub>
-\</p>
+<p align="center">
+  <sub>All security testing should be conducted only on systems you own or have explicit authorization to assess.</sub>
+</p>
