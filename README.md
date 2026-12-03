@@ -2,106 +2,122 @@
   <img src="logo.png" alt="Hackthon-X Red Team Hacker Banner" width="100%">
 </p>
 
+<div align="center"> 🟣 hackthon-x | Purple Team Hacker </div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Red+Team+Operator;Offensive+Security+Enthusiast;Ethical+Hacker;Breaking+Systems+to+Build+Better+Defenses" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Red%20Team-ff0000?style=for-the-badge&logo=target&logoColor=white" />
-  <img src="https://img.shields.io/badge/Domain-Cybersecurity-00ff41?style=for-the-badge&logo=hackthebox&logoColor=black" />
-  <img src="https://img.shields.io/badge/Approach-Offensive%20Security-black?style=for-the-badge&logo=kalilinux&logoColor=white" />
-</p>
+  <h3>⚔️ Attack. 🛡️ Defend. 🔍 Detect. 🔐 Secure.</h3>
+
+  <strong>Purple Team Hacker | Offensive Security | Defensive Security | Ethical Hacking</strong>
+
+</div>
+---
+
+## 👨‍💻 About Me
+
+Hey! I'm **hackthon-x**, a cybersecurity enthusiast focused on both offensive and defensive security.
+
+I believe understanding how attackers think is essential to building stronger defenses.
+
+My interests include:
+
+- ⚔️ Offensive Security & Penetration Testing
+- 🛡️ Defensive Security & Blue Team Operations
+- 🔴 Red Team Techniques & Adversary Emulation
+- 🔍 Vulnerability Assessment & Security Research
+- 🕵️ Threat Hunting & Threat Intelligence
+- 🔐 Application & Web Security
+- 🐉 Linux Security & Kali Linux
+- 🧪 Security Automation & Tool Development
+
+**My mission:** Find weaknesses, understand threats, strengthen defenses, and build a more secure digital world.
 
 ---
 
-## 🧑‍💻 About Me
+## ⚔️ My Purple Team Mindset
 
-I'm **hacktho-x**, a cybersecurity enthusiast focused on **Red Team Operations, Offensive Security, and Ethical Hacking**.
+| 🔴 Offensive Security   | 🟣 Purple Team         | 🔵 Defensive Security |
+| ----------------------- | ---------------------- | --------------------- |
+| Penetration Testing     | Adversary Simulation   | Threat Hunting        |
+| Vulnerability Discovery | Security Validation    | Incident Response     |
+| Red Team Operations     | Attack Detection       | SOC Operations        |
+| Exploit Analysis        | Detection Engineering  | Security Hardening    |
+| Attack Surface Analysis | Continuous Improvement | Risk Management       |
 
-I enjoy understanding how systems work, identifying security weaknesses, and exploring attack techniques to help strengthen digital infrastructure.
-
-My interests revolve around simulating real-world adversarial scenarios, developing security tools, and continuously improving my technical skills.
-
-> "Think like an attacker. Act with permission. Defend like a professional."
+---
 
 ## 🎯 Areas of Interest
 
-- 🔴 Red Team Operations & Adversary Simulation
-- 🕵️ Penetration Testing & Vulnerability Assessment
-- 🌐 Web Application Security
-- 🖥️ Network & Infrastructure Security
-- ⚡ Active Directory Security
-- 🔍 OSINT & Reconnaissance
-- 🐚 Exploit Research & Development
-- 🛡️ Detection Evasion & Defensive Security Research
-- 🧪 Security Automation & Scripting
-
-## 🛠️ Technical Arsenal
-
-**Operating Systems**
-- Kali Linux
-- Parrot Security OS
-- Linux
-- Windows
-
-**Security Tools**
-- Burp Suite
-- Nmap
-- Metasploit
-- Wireshark
-- OWASP ZAP
-- Gobuster
-- ffuf
-- BloodHound
-
-**Programming & Scripting**
-- Python
-- Bash
-- PowerShell
-- JavaScript
-
-**Platforms & Labs**
-- Hack The Box
-- TryHackMe
-- OWASP
-
-## 📂 What You'll Find Here
-
-My GitHub is a collection of cybersecurity-related projects, experiments, and research, including:
-
-- 🔧 Custom security tools and automation scripts
-- 🔍 Reconnaissance and enumeration utilities
-- 🧪 Penetration testing methodologies
-- 📚 Technical documentation and security notes
-- 🛡️ Offensive and defensive security research
-- 💻 Programming projects related to cybersecurity
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hackthon-x&theme=radical&hide_border=true" width="70%" />
-</p>
-
-## ⚖️ Ethical Commitment
-
-All security research, tools, and demonstrations shared here are intended for educational purposes and authorized security testing.
-
-I believe in responsible disclosure, ethical hacking, and using offensive security knowledge to improve cybersecurity.
-
-**Unauthorized access is not the objective. Understanding security is.**
+- Web Application Security
+- Network Security
+- Vulnerability Research
+- Penetration Testing
+- Security Automation
+- Threat Intelligence
+- Detection Engineering
+- Incident Response
+- Application Security
+- Red Team vs Blue Team Operations
 
 ---
 
+## 📚 Currently Learning & Improving
+
+- Advanced Purple Team Operations
+- Modern Application Security
+- Threat Detection & Analysis
+- Security Engineering
+- Automated Vulnerability Assessment
+- Linux Security
+- Secure Software Development
+
+---
+## 📊 GitHub Statistics
+
 <p align="center">
-  <img src="https://img.shields.io/badge/ACCESS-AUTHORIZED%20ONLY-00ff41?style=for-the-badge&logo=protonvpn&logoColor=black" />
+  <img src="https://github-readme-stats.vercel.app/api?username=hackthon-x&show_icons=true&theme=midnight-purple&hide_border=true" height="165" alt="GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hackthon-x&layout=compact&theme=midnight-purple&hide_border=true" height="165" alt="Top Languages">
 </p>
 
 <p align="center">
-  <b>hacktho-x</b> | Red Team • Offensive Security • Cyber Research
+  <img src="https://streak-stats.demolab.com?user=hackthon-x&theme=midnight-purple&hide_border=true" alt="GitHub Streak">
+</p>
+
+---
+
+## 🏴 My Philosophy
+
+> Think like an attacker.
+> Build like a defender.
+> Operate like a Purple Teamer.
+
+I believe cybersecurity is not just about finding vulnerabilities. It's about understanding them, validating security controls, improving detection, and making systems stronger.
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/hackthon-x">
+    <img src="https://img.shields.io/badge/GitHub-hackthon--x-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile">
+  </a>
 </p>
 
 <p align="center">
-  <i>Exploit knowledge. Strengthen security. Stay curious.</i>
+  🟣 Let's connect, collaborate and make cybersecurity stronger!
 </p>
-  ⭐ Thanks for visiting my profile! Keep coding and keep growing.
-</p>
+\<p align="center">
+&#x20; ⭐ Explore my repositories, follow my projects, and let's make the digital world safer.
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<b>🟣 HACK • TEST • DEFEND • IMPROVE 🟣\</b>
+&#x20; \<br>
+&#x20; \<i>Building a more secure tomorrow.\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<sub>All security testing should be conducted only on systems you own or have explicit authorization to assess.\</sub>
+\</p>
