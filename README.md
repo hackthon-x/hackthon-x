@@ -34,67 +34,6 @@ My interests include:
 
 ---
 
-## ⚔️ My Purple Team Mindset
-
-| 🔴 Offensive Security   | 🟣 Purple Team         | 🔵 Defensive Security |
-| ----------------------- | ---------------------- | --------------------- |
-| Penetration Testing     | Adversary Simulation   | Threat Hunting        |
-| Vulnerability Discovery | Security Validation    | Incident Response     |
-| Red Team Operations     | Attack Detection       | SOC Operations        |
-| Exploit Analysis        | Detection Engineering  | Security Hardening    |
-| Attack Surface Analysis | Continuous Improvement | Risk Management       |
-
----
-
-## 🎯 Areas of Interest
-
-- Web Application Security
-- Network Security
-- Vulnerability Research
-- Penetration Testing
-- Security Automation
-- Threat Intelligence
-- Detection Engineering
-- Incident Response
-- Application Security
-- Red Team vs Blue Team Operations
-
----
-
-## 📚 Currently Learning & Improving
-
-- Advanced Purple Team Operations
-- Modern Application Security
-- Threat Detection & Analysis
-- Security Engineering
-- Automated Vulnerability Assessment
-- Linux Security
-- Secure Software Development
-
----
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hackthon-x&show_icons=true&theme=midnight-purple&hide_border=true" height="165" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hackthon-x&layout=compact&theme=midnight-purple&hide_border=true" height="165" alt="Top Languages">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=hackthon-x&theme=midnight-purple&hide_border=true" alt="GitHub Streak">
-</p>
-
----
-
-## 🏴 My Philosophy
-
-> Think like an attacker.
-> Build like a defender.
-> Operate like a Purple Teamer.
-
-I believe cybersecurity is not just about finding vulnerabilities. It's about understanding them, validating security controls, improving detection, and making systems stronger.
-
----
-
 ## 🤝 Let's Connect
 
 <p align="center">
@@ -111,14 +50,7 @@ I believe cybersecurity is not just about finding vulnerabilities. It's about un
 \</p>
 
 ---
-## 🟣 My Motto
+<p align="center"> ⚖️ Ethical Commitment & Disclaimer <p align="center">
 
-<p align="center">
-  <b>🟣 HACK • TEST • DEFEND • IMPROVE 🟣</b>
-  <br>
-  <i>Building a more secure tomorrow.</i>
-</p>
+    ⚠️ Educational & Authorized Use Only All security research, tools, and demonstrations shared in this repository are strictly intended for educational purposes and authorized security testing.
 
-<p align="center">
-  <sub>All security testing should be conducted only on systems you own or have explicit authorization to assess.</sub>
-</p>
