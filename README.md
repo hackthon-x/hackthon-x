@@ -1,33 +1,45 @@
-<p align="center">
-  <img src="logo.png" alt="Hackthon-X Red Team Hacker Banner" width="100%">
-</p>
+![Kira Banner](./logo.png)
 
-## 👨‍💻 About Me
+# Hi there, I'm Hackthon 👋
 
-Hey! I'm **hackthon-x**, a cybersecurity enthusiast focused on both offensive and defensive security.
+### 🛡️ Ethical Hacker | Security Researcher | Bug Bounty Hunter
 
-I believe understanding how attackers think is essential to building stronger defenses.
-
-My interests include:
-
-- ⚔️ Offensive Security & Penetration Testing
-- 🛡️ Defensive Security & Blue Team Operations
-- 🔴 Red Team Techniques & Adversary Emulation
-- 🔍 Vulnerability Assessment & Security Research
-- 🕵️ Threat Hunting & Threat Intelligence
-- 🔐 Application & Web Security
-- 🐉 Linux Security & Kali Linux
-- 🧪 Security Automation & Tool Development
-
-**My mission:** Find weaknesses, understand threats, strengthen defenses, and build a more secure digital world.
+Welcome to my GitHub profile! I am passionate about cybersecurity, finding vulnerabilities, and making the digital world a safer place.
 
 ---
-📫 Connect With Me
 
-    🐙 GitHub: https://github.com/hackthon-x
+### 🔍 About Me
+- 🔭 **Specialization:** Web Application Security & Penetration Testing
+- 🛡️ **Expertise:** Red Team Operations, Vulnerability Assessment & Security Research
+- 🎯 **Focus:** Open-Source Security Tools, CTFs & Advanced Security Research
+- ⚡ **Mindset:** Think like an attacker. Build stronger defenses.
 
 ---
-<p align="center"> ⚖️ Ethical Commitment & Disclaimer <p align="center">
 
-    ⚠️ Educational & Authorized Use Only All security research, tools, and demonstrations shared in this repository are strictly intended for educational purposes and authorized security testing.
+### 🛡️ Security & Pentesting Tools
+- **Web & AppSec:** Burp Suite Pro, OWASP ZAP, Gobuster, FFUF, SQLmap, Nikto, Dirsearch
+- **Network & Recon:** Nmap, Wireshark, Netcat, Responder, Bettercap, Aircrack-ng
+- **Exploitation & AD:** Metasploit, BloodHound, Mimikatz, Impacket, CrackMapExec, Hydra, Hashcat, John the Ripper
+- **Vulnerability & SIEM:** Nessus, Splunk, Wazuh, Ghidra, Autopsy
 
+
+---
+
+
+### 🛡️ Core Principles
+* **Responsible Disclosure:** Committed to reporting vulnerabilities ethically to help patch and secure systems.
+* **Defensive Mindset:** Leveraging offensive security knowledge solely to build stronger defenses and improve overall cybersecurity.
+* **Strict Authorization:** Unauthorized access or malicious exploitation is never the objective—**understanding and strengthening security is.**
+
+---
+
+### 📫 Connect With Me
+- 🐙 **GitHub:** [Hackthon-x](https://github.com/hackthon-x)
+---
+
+<div align="center">
+
+## ⚖️ Ethical Commitment & Disclaimer
+
+> **⚠️ Educational & Authorized Use Only**
+> All security research, tools, and demonstrations shared in this repository are strictly intended for **educational purposes** and **authorized security testing**.
