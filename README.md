@@ -2,6 +2,8 @@
   <img src="logo.png" alt="Hackthon-X Red Team Hacker Banner" width="100%">
 </p>
 
+<p align="center"> Purple Team | Learn </Purple> <p align="center">
+
 ## 👨‍💻 About Me
 
 Hey! I'm **hackthon-x**, a cybersecurity enthusiast focused on both offensive and defensive security.
@@ -24,7 +26,7 @@ My interests include:
 ---
 📫 Connect With Me
 
-    🐙 GitHub: hackthon-x
+    🐙 GitHub: https://github.com/hackthon-x
 
 ---
 <p align="center"> ⚖️ Ethical Commitment & Disclaimer <p align="center">
