@@ -1,4 +1,4 @@
-![Kira logo](./logo.png)
+![Hackthon Banner](./logo.png)
 
 # Hi there, I'm Hackthon 👋
 
